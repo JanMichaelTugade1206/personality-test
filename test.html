@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" type="image/x-icon" href="Resources/ModelMLogo.png">
+    <link rel="stylesheet" href="CSS/style.css" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content=" user-scalable=no,  width=device-width, initial-scale=1.0"
+    />
+    <script src="JS/temp.js"></script>
+    <title>Introvert or Extrovert Test</title>
+  </head>
+  <body>
+    <!--TEST-->
+    
+    <div id="testContainer">
+      <div id="personalInfoContainer">
+        <img src="Resources\ModelMLogo.png" id="logo" width="80px" />
+        <h2 class="titleLogo">
+          INTROVERT<br />
+          OR EXTROVERT TEST
+        </h2>
+        <label for="dateInput">Date</label>
+        <input type="text" id="dateInput" readonly>
+        
+        <label for="nameInput">Name:</label>
+        <input type="text" id="nameInput" /><br />
+
+        <label for="ageInput">Age:</label>
+        <input type="number" id="ageInput" pattern="[0-9]{2}" /><br />
+
+        <label for="genderInput">Gender:</label>
+        <select id="genderInput">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option></select
+        ><br />
+
+        <input type="file" id="file-input" accept=".xml">
+        <button id="startButton" disabled>Start</button>
+      </div>
+      <div id="questionsContainer" style="display: none">
+        <div class="circle">
+          <h3 id="questionId"></h3>
+        </div>
+        <img id="questionImage" src="" alt="Question Image" />
+        <div>
+          <h1 id="questionText"></h1>
+        </div>
+        <div id="btnContainer">
+          <button id="yesBtn"></button>
+          <button id="noBtn"></button>
+        </div>
+      </div>
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+  </body>
+</html>

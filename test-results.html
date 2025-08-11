@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" type="image/x-icon" href="Resources/ModelMLogo.png">
+    <link rel="stylesheet" href="CSS/style.css" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content=" user-scalable=no,  width=device-width, initial-scale=1.0"
+    />
+    <title>Model M:Personality Test</title>
+    <script src="JS/test-results.js" defer></script>
+  </head>
+  <body>
+    <div class="navbar">
+      <header>
+        <img src="Resources\ModelMLogo.png" id="logo" width="80px" />
+        <h2 class="titleLogo">
+          INTROVERT<br />
+          OR EXTROVERT TEST
+        </h2>
+        <ul class="navbar">
+          <li><a href="index.html" id="HOME">HOME</a></li>
+          <li><a href="index.html#aboutContainer" id="ABOUT">ABOUT</a></li>
+          <li><a href="index.html#research" id="RESEARCH">RESEARCH</a></li>
+          <li>
+            <a href="test-results.html" id="TEST RESULTS">TEST RESULTS</a>
+          </li>
+        </ul>
+      </header>
+      <script type="text/javascript">
+        window.addEventListener("scroll", function () {
+          var header = document.querySelector("header");
+          header.classList.toggle("sticky", window.scrollY > 0);
+        });
+      </script>
+    </div>
+
+    <div class="resultsContainer">
+      <div class="numOfTestContainer">
+        <h4>Number of Overall Tests Completed:</h4>
+        <h2 id="counter">36</h2>
+        <p id="datetoday">Initial date</p>
+      </div>
+
+      <div class="ratioContainer">
+        <h4>Results Ratio:</h4>
+        <h2 id="ratio">18 : 18</h2>
+        <!-- To retrieve data from loacl storage-->
+        <div class="introvertlabel">INTROVERT</div>
+        <div class="extrovertlabel">EXTROVERT</div>
+      </div>
+
+      <div class="tableContainer">
+        <table id="resultsTable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Age</th>
+              <th>Date</th>
+              <th>Introvert/Extrovert</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+        <p id="totalResults"></p>
+      </div>
+
+      <div class="filterContainer">
+        <h2>FILTERS:</h2>
+        <button type="button" onclick="filterBy('introvert')">INTROVERT</button>
+        <button type="button" onclick="filterBy('extrovert')">EXTROVERT</button>
+        <button type="button" onclick="filterBy('male')">MALE</button>
+        <button type="button" onclick="filterBy('female')">FEMALE</button>
+        <button type="button" onclick="filterBy('teen')">TEEN</button>
+        <button type="button" onclick="filterBy('senior')">SENIOR</button>
+        <button type="button" onclick="filterBy('adult')">ADULT</button>
+        <button type="button" onclick="resetFilters()">RESET FILTERS</button>
+      </div>
+    </div>
+  </body>
+</html>

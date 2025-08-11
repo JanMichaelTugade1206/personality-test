@@ -1,0 +1,128 @@
+<questions>
+  <question id="1">
+    <q>Meeting new people makes me feel drained</q>
+    <image>Resources/question1.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="2">
+    <q>I prefer to listen rather than talk when meeting new people</q>
+    <image>Resources/question2.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="3">
+    <q>I enjoy expressing myself in writing because I can be precise</q>
+    <image>Resources/question3.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="4">
+    <q>I feel good when I spend time alone in nature</q>
+    <image>Resources/question4.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="5">
+    <q>Whenever conversation bores me, I start to daydream</q>
+    <image>Resources/question5.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="6">
+    <q>My favorite hobbies are things I can do alone</q>
+    <image>Resources/question6.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="7">
+    <q>I have just a couple of people whom I consider friends</q>
+    <image>Resources/question7.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="8">
+    <q>
+      I am most comfortable in group conversation rather than in one to one
+      conversations with new people</q
+    >
+    <image>Resources/question8.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="9">
+    <q>I like to be the center of attention</q>
+    <image>Resources/question9.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="10">
+    <q>Strangers Often approach me to engage in conversation</q>
+    <image>Resources/question10.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="11">
+    <q>I am interested to know about people's daily lives</q>
+    <image>Resources/question11.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="12">
+    <q>Whenever conversations bores me I change the topic</q>
+    <image>Resources/question12.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="13">
+    <q
+      >I feel comfortable asking people I just have met personal questions as
+      part of small talk</q
+    >
+    <image>Resources/question13.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="14">
+    <q>I have a wide network of friends and acquaintances</q>
+    <image>Resources/question14.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+  <question id="15">
+    <q>I consider myself to be outgoing</q>
+    <image>Resources/question15.png</image>
+    <a>
+      <ans1>Yes</ans1>
+      <ans2>No</ans2>
+    </a>
+  </question>
+</questions>
