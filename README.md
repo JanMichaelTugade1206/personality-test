@@ -1,2 +1,1 @@
-# midterm-webtech
-Activity3.1
+# Personality Test
